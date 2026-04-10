@@ -163,3 +163,5 @@ autolit doctor
 ```
 
 ## Sample autolit repo
+
+See a sample on AI in Hiring created by autolit here: https://github.com/parasurama/autolit-ai-hiring
