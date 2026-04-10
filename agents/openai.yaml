@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autolit"
+  short_description: "Run Zotero-backed literature init, sync, distillation, and synthesis"
+  default_prompt: "Use $autolit to initialize, sync, distill, or synthesize the literature workspace in this repo."

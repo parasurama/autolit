@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autolit"
+version = "0.1.9"
+description = "Deterministic CLI for Zotero-backed literature workspaces"
+requires-python = ">=3.11"
+
+[project.scripts]
+autolit = "autolit_cli:main"
+
+[tool.setuptools]
+py-modules = ["autolit_cli"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts", "references"]
+
+[tool.setuptools.package-data]
+references = ["*.md"]
